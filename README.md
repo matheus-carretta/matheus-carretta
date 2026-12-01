@@ -63,7 +63,3 @@ Desde pequeno sempre fui apaixonado por jogos, adorava resolver puzzles e vencer
 <img alt="Lint"src="https://img.shields.io/badge/stylelint-000?style=for-the-badge&logo=stylelint&logoColor=white">
 </div><br/>
 </div>
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=matheus-carretta&show_icons=true&theme=radical)
-
-<img align="center" width="500px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheus-carretta&layout=compact&theme=radical" />
