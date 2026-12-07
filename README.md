@@ -5,7 +5,7 @@ Desde pequeno sempre fui apaixonado por jogos, adorava resolver puzzles e vencer
 
 <p><strong>Curiosidades e infos:</strong></p>
  
-- 👨‍💻 Focando meus estudos em Microserviços atualmente.
+- 👨‍💻 Focando meus estudos em Inteligência Artificial atualmente.
 - :video_game: Adoro jogar, acompanhar streams e assistir filmes.
 - :briefcase: Já atuei como suporte técnico e professor universitário.
 - :mailbox: Entre em contato pelo email matheuscarretta@gmail.com.
